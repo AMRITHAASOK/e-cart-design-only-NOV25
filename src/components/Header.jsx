@@ -8,7 +8,7 @@ import NavDropdown from 'react-bootstrap/NavDropdown';
 function Header() {
   return (
     <div>
-      <Navbar expand="lg" fixed="top" className="bg rounded-pill m-5 px-4 shadow">
+      <Navbar expand="lg" fixed="top" className="bg rounded-pill m-5 px-4 shadow " >
       <Container fluid>
         <Navbar.Brand href="/" className='text-light'>ShopNShop</Navbar.Brand>
         <Navbar.Toggle aria-controls="navbarScroll" />
@@ -37,7 +37,7 @@ function Header() {
             <Nav.Link className='text-light' href="/wishlist">
               Wishlist
             </Nav.Link>
-             <Nav.Link href="/wishlist" className='text-light'>
+             <Nav.Link href="/cart" className='text-light'>
               Cart
             </Nav.Link>
            </Nav>
